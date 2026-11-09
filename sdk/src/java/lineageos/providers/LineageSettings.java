@@ -1427,6 +1427,19 @@ public final class LineageSettings {
                 sBooleanValidator;
 
         /**
+         * Whether charging control has been cancelled for the current charging session.
+         * The value is boolean (1 or 0).
+         *
+         * @hide
+         */
+        public static final String CHARGING_CONTROL_CANCELLED_ONCE =
+                "charging_control_cancelled_once";
+
+        /** @hide */
+        public static final Validator CHARGING_CONTROL_CANCELLED_ONCE_VALIDATOR =
+                sBooleanValidator;
+
+        /**
          * Charging control mode, one of AUTO (1; default), CUSTOM (2), or LIMIT (3).
          */
         public static final String CHARGING_CONTROL_MODE = "charging_control_mode";
@@ -2240,6 +2253,8 @@ public final class LineageSettings {
             VALIDATORS.put(BUTTON_BACKLIGHT_ONLY_WHEN_PRESSED,
                     BUTTON_BACKLIGHT_ONLY_WHEN_PRESSED_VALIDATOR);
             VALIDATORS.put(CHARGING_CONTROL_ENABLED, CHARGING_CONTROL_ENABLED_VALIDATOR);
+            VALIDATORS.put(CHARGING_CONTROL_CANCELLED_ONCE,
+                    CHARGING_CONTROL_CANCELLED_ONCE_VALIDATOR);
             VALIDATORS.put(CHARGING_CONTROL_MODE, CHARGING_CONTROL_MODE_VALIDATOR);
             VALIDATORS.put(CHARGING_CONTROL_START_TIME, CHARGING_CONTROL_START_TIME_VALIDATOR);
             VALIDATORS.put(CHARGING_CONTROL_TARGET_TIME, CHARGING_CONTROL_TARGET_TIME_VALIDATOR);
